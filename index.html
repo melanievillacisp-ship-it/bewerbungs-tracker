@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meine Bewerbungen</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="app">
+
+    <header>
+      <h1>Meine Bewerbungen</h1>
+      <p>Mein Weg zur Ausbildung in Deutschland</p>
+    </header>
+
+    <section class="stats">
+
+      <div class="stat-card">
+        <h2 id="totalApplications">0</h2>
+        <p>Bewerbungen</p>
+      </div>
+
+      <div class="stat-card">
+        <h2 id="interviews">0</h2>
+        <p>Vorstellungsgespräche</p>
+      </div>
+
+      <div class="stat-card">
+        <h2 id="rejections">0</h2>
+        <p>Absagen</p>
+      </div>
+
+      <div class="stat-card">
+        <h2 id="openApplications">0</h2>
+        <p>Offene Bewerbungen</p>
+      </div>
+
+      <div class="stat-card">
+        <h2 id="acceptances">0</h2>
+        <p>Zusagen</p>
+      </div>
+
+      <div class="stat-card">
+        <h2 id="overdueReminders">0</h2>
+        <p>Überfällige Erinnerungen</p>
+      </div>
+
+    </section>
+
+    <section class="form-section">
+      <h2>Neue Bewerbung hinzufügen</h2>
+
+      <input id="company" type="text" placeholder="Name des Unternehmens">
+
+      <input id="position" type="text" placeholder="Ausbildungsberuf">
+
+      <label for="date">Bewerbungsdatum:</label>
+      <input id="date" type="date">
+
+      <label for="notes">Notizen:</label>
+      <textarea id="notes" placeholder="Notizen hinzufügen..." rows="4"></textarea>
+
+      <label for="reminder">Erinnerungsdatum:</label>
+      <input id="reminder" type="date">
+
+      <button id="addButton">Bewerbung hinzufügen</button>
+    </section>
+
+    <section class="applications">
+      <h2>Meine Bewerbungen</h2>
+
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Unternehmen suchen..."
+      >
+
+      <select id="statusFilter">
+        <option value="Alle">Alle Bewerbungen</option>
+        <option value="Bewerbung gesendet">Bewerbung gesendet</option>
+        <option value="Vorstellungsgespräch">Vorstellungsgespräch</option>
+        <option value="Absage">Absage</option>
+        <option value="Zusage">Zusage</option>
+      </select>
+
+      <button id="exportButton">Bewerbungen exportieren (CSV)</button>
+
+      <div id="applicationList"></div>
+    </section>
+
+  </div>
+</body>
+</html>
